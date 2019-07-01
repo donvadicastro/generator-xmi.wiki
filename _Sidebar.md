@@ -1,1 +1,43 @@
-## Table of contents
+## Table of Contents
+<!-- to regenerate call "npm run readme:generate-toc" -->
+
+<!-- toc -->
+
+- [Call generatoror](#call-generatoror)
+    + [Call generator with default options](#call-generator-with-default-options)
+    + [Call generator with additional options](#call-generator-with-additional-options)
+- [Class diagram](#class-diagram)
+  * [Interface generation](#interface-generation)
+  * [Class generation](#class-generation)
+  * [Class association generation](#class-association-generation)
+  * [Class generalization generation](#class-generalization-generation)
+  * [Listen and react to class events](#listen-and-react-to-class-events)
+- [Component diagram](#component-diagram)
+  * [Component generation](#component-generation)
+  * [Components dependency generation](#components-dependency-generation)
+- [Sequence diagram](#sequence-diagram)
+  * [Sequence diagram generation](#sequence-diagram-generation)
+  * [Sequence diagram loop generation](#sequence-diagram-loop-generation)
+  * [Sequence diagram condition generation](#sequence-diagram-condition-generation)
+- [User interface diagram](#user-interface-diagram)
+  * [UI iteractions generation](#ui-iteractions-generation)
+- [Generated project](#generated-project)
+  * [File and directory structure](#file-and-directory-structure)
+  * [Build-in commands](#build-in-commands)
+  * [Start local web server](#start-local-web-server)
+  * ["Design to API" mapping explanation](#design-to-api-mapping-explanation)
+    + [Sequence diagram as REST API endpoint implementation](#sequence-diagram-as-rest-api-endpoint-implementation)
+      - [Example](#example)
+    + [Class diagram as REST API endpoint implementation](#class-diagram-as-rest-api-endpoint-implementation)
+      - [Example](#example-1)
+  * ["Design to App" mapping explanation](#design-to-app-mapping-explanation)
+    + [Class diagram to CRUD UI](#class-diagram-to-crud-ui)
+      - [Example](#example-2)
+      - [Example](#example-3)
+    + ["User interface" diagram supported controls](#user-interface-diagram-supported-controls)
+    + [Bind data to controls from business process models](#bind-data-to-controls-from-business-process-models)
+      - [Example](#example-4)
+    + [Bind data to controls from domain entities](#bind-data-to-controls-from-domain-entities)
+    + [How to display references?](#how-to-display-references)
+
+<!-- tocstop -->
