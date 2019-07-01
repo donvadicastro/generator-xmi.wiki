@@ -1,4 +1,4 @@
-### Interface generation
+## Interface generation
 **Important!!!** Interface properties are not reflected in object that it implement. Only methods.
 
 ![interface generation](images/interface.png)
@@ -40,7 +40,7 @@ export interface BContract {
 }
 ```
 
-### Class generation
+## Class generation
 ![class diagrams](images//class.png)
 
 ```typescript
@@ -73,7 +73,7 @@ export interface BuildingContract {
 }
 ```
 
-### Class association generation
+## Class association generation
 ![class association diagrams](images//association.png)
 
 ```typescript
@@ -113,7 +113,7 @@ export abstract class AircraftBase extends ComponentBase implements AircraftCont
 }
 ```
 
-### Class generalization generation
+## Class generalization generation
 ![class generalization diagrams](images//generalization.png)
 
 ```typescript
@@ -145,7 +145,7 @@ export abstract class StudentBase extends PersonBase implements StudentContract 
 }
 ```
 
-### Listen and react to class events
+## Listen and react to class events
 After project generation each class in class diagram will be presented as set of UI forms to support full set of CRUD operations
 over defined entity (Create/Read/Update/Delete).
 
