@@ -31,10 +31,9 @@ where "type" can be next:
 Each generated sequence diagrams can be represented as individual API endpoint so can be triggered by any REST client or from bound Swagger client. Swagger is also added as part of generated project.
 
 Next command will be available after project generation:
-* "**api:compile**" - compile application
 * "**api:start**" - start local web server
-* "**api:dev**" - start local web server in debug mode (with ability to debug)
-* "**api:test**" - test generated project
+* "**app:start**" - run local application
+
 
 ### Start local web server
 Navigate to "[http://localhost:3000/api-explorer](http://localhost:3000/api-explorer)" to run local Swagger.
