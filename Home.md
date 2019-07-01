@@ -68,7 +68,7 @@ where "type" can be next:
 ### Interface generation
 **Important!!!** Interface properties are not reflected in object that it implement. Only methods.
 
-![interface generation](./assets/wiki/images/interface.png)
+![interface generation](assets/wiki/images/interface.png)
 
 ```typescript
 // A
