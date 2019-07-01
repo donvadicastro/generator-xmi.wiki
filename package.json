@@ -1,0 +1,22 @@
+{
+  "name": "generator-xmi.wiki",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "readme:generate-toc": "markdown-toc -i readme.md"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/donvadicastro/generator-xmi.wiki.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/donvadicastro/generator-xmi.wiki/issues"
+  },
+  "homepage": "https://github.com/donvadicastro/generator-xmi.wiki#readme",
+  "devDependencies": {
+    "markdown-toc": "^1.2.0"
+  }
+}
