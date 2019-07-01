@@ -108,7 +108,7 @@ export interface BContract {
 ```
 
 ### Class generation
-![class diagrams](./assets/wiki/images/class.png)
+![class diagrams](images/class.png)
 
 ```typescript
 // bulding
@@ -141,7 +141,7 @@ export interface BuildingContract {
 ```
 
 ### Class association generation
-![class association diagrams](./assets/wiki/images/association.png)
+![class association diagrams](images/association.png)
 
 ```typescript
 // city
@@ -181,7 +181,7 @@ export abstract class AircraftBase extends ComponentBase implements AircraftCont
 ```
 
 ### Class generalization generation
-![class generalization diagrams](./assets/wiki/images/generalization.png)
+![class generalization diagrams](images/generalization.png)
 
 ```typescript
 // person
@@ -230,7 +230,7 @@ over generated code by adding specific class annotation to custom methods.
 
 ## Component diagram
 ### Component generation
-![component generation](./assets/wiki/images/component.png)
+![component generation](images/component.png)
 
 * input interfaces will be transformed into component constructor injected property
 * output interfaces will be transformed into component public methods
@@ -283,7 +283,7 @@ export interface OutContract {
 ```
 
 ### Components dependency generation
-![components dependency generation](./assets/wiki/images/component-dep.png)
+![components dependency generation](images/component-dep.png)
 
 * `TelegramBot` and `StorageService` components depends on `ConfidurationService` component
 * Dependent component is injected through component constructor
@@ -338,7 +338,7 @@ export interface NotificationContract {
 
 ## Sequence diagram
 ### Sequence diagram generation
-![sequence diagram generation](./assets/wiki/images/sequence.png)
+![sequence diagram generation](images/sequence.png)
 
 * `inputState` is an process initial data
 * All actors injected into process through constructor injection
@@ -388,7 +388,7 @@ export class EaCollaboration1 {
 ```
 
 ### Sequence diagram loop generation
-![Sequence loop](./assets/wiki/images/loop.png)
+![Sequence loop](images/loop.png)
 
 Loop condition is used to repeat certain sub-flow number of times based on loop condition check result.
 
@@ -427,7 +427,7 @@ export abstract class C1Base extends ComponentBase implements C1Contract {
 ```
 
 ### Sequence diagram condition generation
-![Sequence condition](./assets/wiki/images/sequence-condition.png)
+![Sequence condition](images/sequence-condition.png)
 
 "Alt condition" is used to choose execution flow based on specific condition(s). 
 Many conditions can be applied to single "alt block", so on solution level condition block
@@ -502,11 +502,11 @@ export class EaCollaboration1 {
 ```
 **!!! Important**
 "Alt condition" should be duplicated in message properties
-![Sequence condition props](./assets/wiki/images/sequence-condition-props.png)
+![Sequence condition props](images/sequence-condition-props.png)
 
 ## User interface diagram
 ### UI iteractions generation
-![UI generation](./assets/wiki/images/ui.png)
+![UI generation](images/ui.png)
 
 * Screen can be configured to execute instructions (designed as sequence diagram) when applied to action control (button)
 * By default user input to start process can be obtained though CMD terminal
@@ -568,7 +568,7 @@ export class EaCollaboration1 {
 ```
 
 `ts-node design\userInterfaceModel\test\screen_iteraction.ts`
-![UI generation example](./assets/wiki/images/ui-example.png)
+![UI generation example](images/ui-example.png)
 
 ## Generated project
 ### File and directory structure
@@ -596,11 +596,11 @@ Each sequence diagram presented in model will be translated into individual REST
 ##### Example
 Diagram
 
-![Sequence diagram](./assets/wiki/images/sequence.png)
+![Sequence diagram](images/sequence.png)
 
 REST API contract
 
-![REST API](./assets/wiki/images/api.png)
+![REST API](images/api.png)
 
 REST API call
 ```CMD
@@ -618,11 +618,11 @@ Each class in model will be covered with set of API to implement full CRUD suppo
 ##### Example
 Diagram
 
-![Class diagram](./assets/wiki/images/class.png)
+![Class diagram](images/class.png)
 
 Generated REST API
 
-![REST CRUD API](./assets/wiki/images/crud.png)
+![REST CRUD API](images/crud.png)
 
 ### "Design to App" mapping explanation
 #### Class diagram to CRUD UI
@@ -631,34 +631,34 @@ Each class in class diagram is represented as set of user forms to perform all s
 ##### Example
 Class in class diagram
 
-![Class diagram](./assets/wiki/images/class-ui.png)
+![Class diagram](images/class-ui.png)
 
 Generated forms:
 1) List all entities with support to add new
-![List diagram](./assets/wiki/images/class-ui-list.png)
+![List diagram](images/class-ui-list.png)
 When list is populated - first row represents link to navigate to edit form.
 
 2) Create/Edit entity
-![List diagram](./assets/wiki/images/class-ui-edit.png)
+![List diagram](images/class-ui-edit.png)
 sented as separated screen in application.
 
 ##### Example
 User interface diagram 
-![User interface diagram](./assets/wiki/images/ui-diagram.png)
+![User interface diagram](images/ui-diagram.png)
 
 Generated screen
-![User interface diagram](./assets/wiki/images/ui-diagram-generated.png)
+![User interface diagram](images/ui-diagram-generated.png)
 
 #### "User interface" diagram supported controls
 | Conrol | Description |  Example |
 |----------|-------------|------|
-| Text | Represents simple editbox | ![Text](./assets/wiki/images/ui-diagram-text.png) |
-| Text<br/>Stereotype="<b>date</b>" | Represents simple editbox | ![Text](./assets/wiki/images/ui-diagram-date.png) |
-| Button | Action control represented as clickable button | ![Button](./assets/wiki/images/ui-diagram-button.png) |
-| Checkbox | Allows to confirm user intention | ![Button](./assets/wiki/images/ui-diagram-checkbox.png) |
-| Combobox | Allows to select single value from list of proposals | ![Button](./assets/wiki/images/ui-diagram-select.png) |
+| Text | Represents simple editbox | ![Text](images/ui-diagram-text.png) |
+| Text<br/>Stereotype="<b>date</b>" | Represents simple editbox | ![Text](images/ui-diagram-date.png) |
+| Button | Action control represented as clickable button | ![Button](images/ui-diagram-button.png) |
+| Checkbox | Allows to confirm user intention | ![Button](images/ui-diagram-checkbox.png) |
+| Combobox | Allows to select single value from list of proposals | ![Button](images/ui-diagram-select.png) |
 | Panel | Allows to group controls into single container |  |
-| Table with selection | Allows to represent list data | ![Button](./assets/wiki/images/ui-diagram-table.png) |
+| Table with selection | Allows to represent list data | ![Button](images/ui-diagram-table.png) |
 
 #### Bind data to controls from business process models
 To be able to populate data into specific controls - this controls need to be linked with diagrams that defines business process to collect data.
@@ -668,13 +668,13 @@ As data comes from business process to controls - flow should be properly direct
 
 ##### Example
 In this example grid control is linked with diagram, defined some business process. Diagram can be dragged to UI form.
-![Bind data](./assets/wiki/images/ui-diagram-bind.png)
+![Bind data](images/ui-diagram-bind.png)
 
 After generation - grid will trigger process execution to bind data. As process is represented with separate API endpoint - 
 result of API call will be used as grid data.
 
 Similar implementation with binding combo list
-![Bind data](./assets/wiki/images/ui-diagram-bind-combo.png)
+![Bind data](images/ui-diagram-bind-combo.png)
 
 #### Bind data to controls from domain entities
 As each class in class diagrams will be represented with own form to manage data - it's expected that user custom forms also need access to this data.
@@ -683,27 +683,27 @@ The most common example - allow to select single item from all available items f
 To add this sort of component into user interface form to get automatic data linkage to domain entity values - class element need to be added to user interface form.
 How to do:
 1) Drop any class into user interface model and specify "drop as" parameter to "instance"
-![Drop class](./assets/wiki/images/ui-diagram-bind-class-1.png)
+![Drop class](images/ui-diagram-bind-class-1.png)
 2) In property window change type of this control to "GUIElement"
-![Change type](./assets/wiki/images/ui-diagram-bind-class-2.png)
+![Change type](images/ui-diagram-bind-class-2.png)
 3) Specify all required attributes (name and alias) and set stereotype to "combobox"
-![Set attributes](./assets/wiki/images/ui-diagram-bind-class-3.png)
+![Set attributes](images/ui-diagram-bind-class-3.png)
 
 After this actions class element will be represented as native "combobox" and will be linked to defined class entity.
 After form generation - control will be bound to data for this class entity.
-![Diaplay](./assets/wiki/images/ui-diagram-bind-class-4.png)
+![Diaplay](images/ui-diagram-bind-class-4.png)
 
 #### How to display references?
 Referenced entities are displayed in dropdowns to simplify linking. 
 Example: `UserExchange` entity has reference to `Exchange` entity, so while creating new `UserExchange`
 entity user will be able to select linked `Exchange` from dropdown on edit form.
  
-![Class reference edit](./assets/wiki/images/ref.png)
+![Class reference edit](images/ref.png)
 
 Reference control (`ExchangeRef`) by default uses "`name`" property to display in popup window. If "`name`"
 property not exists in entity - uses `displayName` tag to properly map to property that need to be shown in popup.
 
-![Class displayName](./assets/wiki/images/displayname.png)
+![Class displayName](images/displayname.png)
 
 In this example `User` entity don't have "`name`" field, so "`username`" field will be displayed when
 will be mapped to user controls.
