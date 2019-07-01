@@ -2,7 +2,7 @@
 ### Interface generation
 **Important!!!** Interface properties are not reflected in object that it implement. Only methods.
 
-![interface generation](../../../images/interface.png)
+![interface generation](../../images/interface.png)
 
 ```typescript
 // A
