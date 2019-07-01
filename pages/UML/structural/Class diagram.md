@@ -1,4 +1,3 @@
-## Class diagram
 ### Interface generation
 **Important!!!** Interface properties are not reflected in object that it implement. Only methods.
 
@@ -42,7 +41,7 @@ export interface BContract {
 ```
 
 ### Class generation
-![class diagrams](../../../images/class.png)
+![class diagrams](images//class.png)
 
 ```typescript
 // bulding
@@ -75,7 +74,7 @@ export interface BuildingContract {
 ```
 
 ### Class association generation
-![class association diagrams](../../../images/association.png)
+![class association diagrams](images//association.png)
 
 ```typescript
 // city
@@ -115,7 +114,7 @@ export abstract class AircraftBase extends ComponentBase implements AircraftCont
 ```
 
 ### Class generalization generation
-![class generalization diagrams](../../../images/generalization.png)
+![class generalization diagrams](images//generalization.png)
 
 ```typescript
 // person
