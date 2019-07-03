@@ -12,4 +12,4 @@ When list is populated - first row represents link to navigate to edit form.
 
 2) Create/Edit entity
 ![List diagram](images/class-ui-edit.png)
-sented as separated screen in application.
+Represented as separated screen in application.
