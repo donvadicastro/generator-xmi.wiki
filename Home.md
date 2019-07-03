@@ -1,8 +1,19 @@
-Bootstrap complete solution from your UML diagram created in "Enterprise Architect". Once bootstrapped - implement required business behaviors for defined actions and that's it. As an results - you will receive complete web application with attached REST API server and Postgres DB storage with created scheme.
+Bootstrap complete solution from your UML diagram created in "Enterprise Architect". 
 
-The fastest solution to prototype architecture design build with TypeScript, NodeJs and Express.
+Once bootstrapped - implement required business behaviors for defined actions and that's it. As an results - you will receive complete web application with attached REST API server and Postgres DB storage with created scheme.
 
-## Call generator
+The fastest solution to prototype architecture design. Build with TypeScript, NodeJs and Express.
+
+## Usage
+Install yo and generator-xmi:
+
+```
+npm install -g yo generator-xmi
+```
+
+**Please note**: If you run into trouble compiling native add-ons during the installation, follow [node-gyp's short guide](https://github.com/nodejs/node-gyp) on required compilation tools.
+
+## Generate project
 #### Call generator with default options
 ```
 yo xmi <file-path>
@@ -22,7 +33,7 @@ yo xmi <file-path> --destination=<destination> --type=<type>
 where "type" can be next:
 
 - **monolith** - default when not specified and generates project as monolith "node"-based application
-- **microservices** - generates set of individual actors
+- (not supported) **microservices** - generates set of individual actors
 
 ## Generated project
 ### File and directory structure
