@@ -39,57 +39,9 @@ Next command will be available after project generation:
 Navigate to "[http://localhost:3000/api-explorer](http://localhost:3000/api-explorer)" to run local Swagger.
 
 ### "Design to API" mapping explanation
-#### Sequence diagram as REST API endpoint implementation
-Each sequence diagram presented in model will be translated into individual REST API endpoint that can interact with system through POST method.
-
-##### Example
-Diagram
-
-![Sequence diagram](images/sequence.png)
-
-REST API contract
-
-![REST API](images/api.png)
-
-REST API call
-```CMD
-curl -X POST "http://localhost:3000/api/v1/sequence" -H "accept: application/json"
-
---> initialize local state storage
---> c1::fn1: 1 ms
---> c2::fn2: 0 ms
---> c1::ret1: 0 ms
-```
-
-#### Class diagram as REST API endpoint implementation
-Each class in model will be covered with set of API to implement full CRUD support.
-
-##### Example
-Diagram
-
-![Class diagram](images/class.png)
-
-Generated REST API
-
-![REST CRUD API](images/crud.png)
-
 ### "Design to App" mapping explanation
+
 #### Class diagram to CRUD UI
-Each class in class diagram is represented as set of user forms to perform all set of CRUD operations.
-
-##### Example
-Class in class diagram
-
-![Class diagram](images/class-ui.png)
-
-Generated forms:
-1) List all entities with support to add new
-![List diagram](images/class-ui-list.png)
-When list is populated - first row represents link to navigate to edit form.
-
-2) Create/Edit entity
-![List diagram](images/class-ui-edit.png)
-sented as separated screen in application.
 
 ##### Example
 User interface diagram 
