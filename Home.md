@@ -1,4 +1,8 @@
-## Call generatoror
+Bootstrap complete solution from your UML diagram created in "Enterprise Architect". Once bootstrapped - implement required business behaviors for defined actions and that's it. As an results - you will receive complete web application with attached REST API server and Postgres DB storage with created scheme.
+
+The fastest solution to prototype architecture design build with TypeScript, NodeJs and Express.
+
+## Call generator
 #### Call generator with default options
 ```
 yo xmi <file-path>
