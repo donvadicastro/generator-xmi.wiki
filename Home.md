@@ -52,6 +52,3 @@ Next command will be available after project generation:
 
 ### Start local web server
 Navigate to "[http://localhost:3000/api-explorer](http://localhost:3000/api-explorer)" to run local Swagger.
-
-### "Design to API" mapping explanation
-### "Design to App" mapping explanation
