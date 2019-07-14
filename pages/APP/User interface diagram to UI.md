@@ -47,3 +47,11 @@ How to do:
 After this actions class element will be represented as native "combobox" and will be linked to defined class entity.
 After form generation - control will be bound to data for this class entity.
 ![Diaplay](images/ui-diagram-bind-class-4.png)
+
+#### Data flow between controls
+When you want to link two controls with parent-child relation, so child control will use selected
+data from parent to update it's content - you need to link dependent controls with "Information flow" link.
+
+![Data flo](images/ui-diagram-data-flow.png)
+
+The most common use case for this relation - cascading dropdowns (select state after selecting country).
