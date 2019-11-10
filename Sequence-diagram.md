@@ -1,4 +1,3 @@
-## Sequence diagram generation
 ![sequence diagram generation](images/sequence.png)
 
 * `inputState` is an process initial data
@@ -6,7 +5,7 @@
 * Actions considered as async operations and returned `Promise`
 
 ```typescript
-export class EaCollaboration1 {
+export class Flow {
     constructor(
         // Actor1
         private cmpactor1: Actor1Contract,
