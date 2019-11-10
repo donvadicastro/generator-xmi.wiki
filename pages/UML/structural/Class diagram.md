@@ -9,7 +9,7 @@ export class A extends ABase {
 }
 
 // A.generated
-export abstract class ABase extends ComponentBase implements AContract {
+export abstract class ABase implements AContract {
     ...
     
     fn1(state: any): Promise < any > {
@@ -53,7 +53,7 @@ export class Building extends BuildingBase {
 }
 
 // building.generated
-export abstract class BuildingBase extends ComponentBase implements BuildingContract {
+export abstract class BuildingBase implements BuildingContract {
     code: number = 0;
 
     constructor() {
@@ -78,7 +78,7 @@ export interface BuildingContract {
 
 ```typescript
 // city
-export abstract class CityBase extends ComponentBase implements CityContract {
+export abstract class CityBase implements CityContract {
     name: string = '';
 
     airlineRef: airlineContract | null = null;
@@ -89,7 +89,7 @@ export abstract class CityBase extends ComponentBase implements CityContract {
 }
 
 // airline
-export abstract class AirlineBase extends ComponentBase implements AirlineContract {
+export abstract class AirlineBase implements AirlineContract {
     name: string = '';
 
     aircraftRefList: aircraftContract[] = [];
@@ -102,7 +102,7 @@ export abstract class AirlineBase extends ComponentBase implements AirlineContra
 }
 
 // aircraft
-export abstract class AircraftBase extends ComponentBase implements AircraftContract {
+export abstract class AircraftBase implements AircraftContract {
     number: string = '';
 
     airlineRef: airlineContract | null = null;
@@ -118,7 +118,7 @@ export abstract class AircraftBase extends ComponentBase implements AircraftCont
 
 ```typescript
 // person
-export abstract class PersonBase extends ComponentBase implements PersonContract {
+export abstract class PersonBase implements PersonContract {
     firstName: string = '';
     lastName: string = '';
 
