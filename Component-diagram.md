@@ -68,7 +68,7 @@ export abstract class ConfigurationServiceBase extends ComponentBase implements 
 
 // StorageService.generated
 export abstract class StorageServiceBase extends ComponentBase implements ... {
-    constructor(protected configure: ConfigureContract) {
+    constructor(@Inject protected configure: ConfigureContract) {
         super();
     }
 
@@ -79,7 +79,7 @@ export abstract class StorageServiceBase extends ComponentBase implements ... {
 
 // TelegramBot.generated
 export abstract class TelegramBotBase extends ComponentBase implements ... {
-    constructor(protected configure: ConfigureContract) {
+    constructor(@Inject protected configure: ConfigureContract) {
         super();
     }
 
