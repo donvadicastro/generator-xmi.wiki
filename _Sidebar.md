@@ -6,7 +6,7 @@
 - [Call generatoror](#call-generatoror)
     + [Call generator with default options](#call-generator-with-default-options)
     + [Call generator with additional options](#call-generator-with-additional-options)
-- [Class diagram](#class-diagram)
+- [Class diagram](pages/uml/structural/class diagram.md)
   * [Interface generation](#interface-generation)
   * [Class generation](#class-generation)
   * [Class association generation](#class-association-generation)
