@@ -1,7 +1,5 @@
 ## Table of Contents
-- [Call generatoror](https://github.com/donvadicastro/generator-xmi/wiki)
-    + [Call generator with default options](https://github.com/donvadicastro/generator-xmi/wiki#call-generator-with-default-options)
-    + [Call generator with additional options](https://github.com/donvadicastro/generator-xmi/wiki#call-generator-with-additional-options)
+- [Generate](https://github.com/donvadicastro/generator-xmi/wiki)
 - [Class diagram](https://github.com/donvadicastro/generator-xmi/wiki/Class-diagram)
   * [Abstraction](https://github.com/donvadicastro/generator-xmi/wiki/Class-diagram#interface-generation)
   * [Association](https://github.com/donvadicastro/generator-xmi/wiki/Class-diagram#class-association-generation)
