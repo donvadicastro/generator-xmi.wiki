@@ -1,5 +1,7 @@
 ## Table of Contents
 - [Generate](https://github.com/donvadicastro/generator-xmi/wiki)
+  * [Sequence diagram as a service](https://github.com/donvadicastro/generator-xmi/wiki/Sequence-diagram-to-REST-API)
+  * [User interface diagram as an SPA](https://github.com/donvadicastro/generator-xmi/wiki/User-interface-diagram-to-UI)
 - [Class diagram](https://github.com/donvadicastro/generator-xmi/wiki/Class-diagram)
   * [Abstraction](https://github.com/donvadicastro/generator-xmi/wiki/Class-diagram#interface-generation)
   * [Association](https://github.com/donvadicastro/generator-xmi/wiki/Class-diagram#class-association-generation)
