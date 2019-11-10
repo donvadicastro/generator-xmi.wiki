@@ -3,7 +3,7 @@
 
 <!-- toc -->
 
-- [Call generatoror](wiki)
+- [Call generatoror]()
     + [Call generator with default options](https://github.com/donvadicastro/generator-xmi/wiki#call-generator-with-default-options)
     + [Call generator with additional options](https://github.com/donvadicastro/generator-xmi/wiki#call-generator-with-additional-options)
 - [Class diagram](https://github.com/donvadicastro/generator-xmi/wiki/Class-diagram)
