@@ -3,9 +3,9 @@
 
 <!-- toc -->
 
-- [Call generatoror](#call-generatoror)
-    + [Call generator with default options](#call-generator-with-default-options)
-    + [Call generator with additional options](#call-generator-with-additional-options)
+- [Call generatoror](wiki)
+    + [Call generator with default options](https://github.com/donvadicastro/generator-xmi/wiki#call-generator-with-default-options)
+    + [Call generator with additional options](https://github.com/donvadicastro/generator-xmi/wiki#call-generator-with-additional-options)
 - [Class diagram](https://github.com/donvadicastro/generator-xmi/wiki/Class-diagram)
   * [Interface generation](#interface-generation)
   * [Class generation](#class-generation)
