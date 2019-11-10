@@ -1,3 +1,35 @@
+![class diagrams](images//class.png)
+
+```typescript
+// bulding
+export class Building extends BuildingBase {
+    //override base actions to implement own business behaviors
+    build(state: any): Promise < any > {
+        return super.build(state);
+    }
+}
+
+// building.generated
+export abstract class BuildingBase implements BuildingContract {
+    code: number = 0;
+
+    constructor() {
+        super();
+    }
+
+    build(state: any): Promise < any > {
+        ...
+    }
+}
+
+// building.contract
+export interface BuildingContract {
+    code: number;
+
+    build(state: any): Promise < any > ;
+}
+```
+
 ## Interface generation
 **Important!!!** Interface properties are not reflected in object that it implement. Only methods.
 
@@ -37,39 +69,6 @@ export interface BContract {
     
     fn1(state: any): Promise < any > ;
     fn2(state: any): Promise < any > ;
-}
-```
-
-## Class generation
-![class diagrams](images//class.png)
-
-```typescript
-// bulding
-export class Building extends BuildingBase {
-    //override base actions to implement own business behaviors
-    build(state: any): Promise < any > {
-        return super.build(state);
-    }
-}
-
-// building.generated
-export abstract class BuildingBase implements BuildingContract {
-    code: number = 0;
-
-    constructor() {
-        super();
-    }
-
-    build(state: any): Promise < any > {
-        ...
-    }
-}
-
-// building.contract
-export interface BuildingContract {
-    code: number;
-
-    build(state: any): Promise < any > ;
 }
 ```
 
