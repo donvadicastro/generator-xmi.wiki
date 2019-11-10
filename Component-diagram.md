@@ -1,4 +1,3 @@
-## Component generation
 ![component generation](images/component.png)
 
 * input interfaces will be transformed into component constructor injected property
