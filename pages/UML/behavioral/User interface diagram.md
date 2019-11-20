@@ -1,64 +1,27 @@
 ## UI iteractions generation
+
+User interface diagrams allows to represents user defined forms to get input data and link it with
+data processing flow.
+
+Sequence diagram, connected to UI diagram, will receive all user input information as input data.
+
 ![UI generation](images/ui.png)
 
-* Screen can be configured to execute instructions (designed as sequence diagram) when applied to action control (button)
-* By default user input to start process can be obtained though CMD terminal
+### Generated user form
+UI diagram will be generated as separate screen page in resulting SPA solution and available by separate url.
+Following the concept of atomicity and isolation - screen will be represented as separate component, that can
+be injected into any other user pages.
 
-```typescript
-//process.generated
-export class Iteraction {
-    run() {
-        const answers = inquirer.prompt([{
-            type: 'checkbox',
-            name: 'sex',
-            message: 'Enter Sex',
-            choices: ['male', 'female']
-        }, {
-            type: 'textbox',
-            name: 'firstName',
-            message: 'Enter first name'
-        }, {
-            type: '',
-            name: 'lastName',
-            message: 'Enter last name'
-        }, ]);
+![UI generated screen](images/ui-generated-screen.png)
 
-        const collaboration0 = new eaCollaboration1(new comp1(), new comp2());
-        collaboration0.run(answers);
-    }
-}
+"Save" button click will trigger "Save user" sequence flow though exposed REST API call.
 
-//sequence.generated
-export class EaCollaboration1 {
-    constructor(
-        // Comp1
-        private cmpcomp1: comp1Contract,
-
-        // Comp2
-        private cmpcomp2: comp2Contract) {}
-
-    run(inputState: any) {
-        let flowAsync = Promise.resolve(inputState);
-
-        // Configure state storage
-        flowAsync = flowAsync.then((state: any) => {
-            return storage.init( /* options ... */ );
-        });
-
-        // Start call comp1
-        flowAsync = flowAsync.then((state: any) => {
-            return this.cmpcomp1.op1(state);
-        });
-
-        // comp1 call comp2
-        flowAsync = flowAsync.then((state: any) => {
-            return this.cmpcomp2.op2(state);
-        });
-
-        return flowAsync.catch(x => console.log(chalk.red('ERROR: '), x));
-    }
+```cmd
+POST http://localhost:3000/api/v1/ui-diagrams/save-user
+{
+  "birthDay":"2019-11-20T21:06:14.000Z",
+  "firstName":"First",
+  "lastName":"Last"
 }
 ```
-
-`ts-node design\userInterfaceModel\test\screen_iteraction.ts`
-![UI generation example](images/ui-example.png)
+Server response will be merged into UI data model and replace current state.
