@@ -11,6 +11,7 @@ Following the concept of atomicity and isolation - screen will be represented as
 be injected into any other user pages.
 
 ![UI generated screen](images/ui-generated-bound.png)
+
 After navigating to page during component initialization data load be loaded and linked as data source.
 
 ```cmd

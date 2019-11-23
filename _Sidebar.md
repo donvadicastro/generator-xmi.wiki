@@ -13,3 +13,4 @@
   * [Condition in diagram](https://github.com/donvadicastro/generator-xmi/wiki/Sequence-diagram#sequence-diagram-condition-generation)
 - [User interface diagram](https://github.com/donvadicastro/generator-xmi/wiki/User-interface-diagram)
   * [Bounded controls](https://github.com/donvadicastro/generator-xmi/wiki/User-interface-diagram-with-bound-control)
+  * [Cascading controls](https://github.com/donvadicastro/generator-xmi/wiki/User-interface-diagram-with-cascading-controls)
