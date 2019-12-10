@@ -14,3 +14,4 @@
 - [User interface diagram](https://github.com/donvadicastro/generator-xmi/wiki/User-interface-diagram)
   * [Bounded controls](https://github.com/donvadicastro/generator-xmi/wiki/User-interface-diagram-with-bound-control)
   * [Cascading controls](https://github.com/donvadicastro/generator-xmi/wiki/User-interface-diagram-with-cascading-controls)
+- [Use cases diagram](https://github.com/donvadicastro/generator-xmi/wiki/Use-cases-and-scenarios-diagram)
