@@ -1,4 +1,4 @@
-![class diagrams](images//class.png)
+![class diagrams](images/class.png)
 
 ```typescript
 // bulding
@@ -73,7 +73,7 @@ export interface BContract {
 ```
 
 ## Class association generation
-![class association diagrams](images//association.png)
+![class association diagrams](images/association.png)
 
 ```typescript
 // city
@@ -113,7 +113,7 @@ export abstract class AircraftBase implements AircraftContract {
 ```
 
 ## Class generalization generation
-![class generalization diagrams](images//generalization.png)
+![class generalization diagrams](images/generalization.png)
 
 ```typescript
 // person
