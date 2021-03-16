@@ -103,3 +103,10 @@ export interface NotificationContract {
     onMessage(state: any): Promise < any > ;
 }
 ```
+
+## Component assembly
+Another approach to link dependent component is to use component assembly link.
+![components assembly](images/component-assembly.png)
+
+In this example "DomainService" explicitly requires "Logger" and "Storage" and these components explicitly 
+provide linkage to parent component.
