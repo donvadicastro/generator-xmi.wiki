@@ -8,6 +8,7 @@
   * [Generalization](https://github.com/donvadicastro/generator-xmi/wiki/Class-diagram#class-generalization-generation)
 - [Component diagram](https://github.com/donvadicastro/generator-xmi/wiki/Component-diagram)
   * [Dependencies](https://github.com/donvadicastro/generator-xmi/wiki/Component-diagram#components-dependency-generation)
+  * [Assembly](https://github.com/donvadicastro/generator-xmi/wiki/Component-diagram#component-assembly)
 - [Sequence diagram](https://github.com/donvadicastro/generator-xmi/wiki/Sequence-diagram)
   * [Loop in diagram](https://github.com/donvadicastro/generator-xmi/wiki/Sequence-diagram#sequence-diagram-loop-generation)
   * [Condition in diagram](https://github.com/donvadicastro/generator-xmi/wiki/Sequence-diagram#sequence-diagram-condition-generation)
